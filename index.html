@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- DEMO: remove noindex when site goes live -->
+<meta name="robots" content="noindex">
+<title>German Elite Auto — BMW, Mercedes &amp; Audi Specialist in New Port Richey, FL</title>
+<meta name="description" content="Independent BMW, Mercedes-Benz and Audi repair specialist on US-19 in New Port Richey. Dealer-level German-car expertise without the dealer bill. Genuine OEM parts, honest diagnostics. Call or text (727) 534-5342.">
+
+<!-- Open Graph / social preview -->
+<meta property="og:type" content="business.business">
+<meta property="og:title" content="German Elite Auto — BMW, Mercedes &amp; Audi Specialist">
+<meta property="og:description" content="German-car expertise at a fraction of the dealer bill in West Pasco. BMW, Mercedes-Benz &amp; Audi service, engine work, diagnostics and genuine OEM parts. New Port Richey, FL.">
+<meta property="og:url" content="https://wilsonramstead.github.io/german-elite-auto/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1644761152591-4ae6dd643850?w=1200&h=630&fit=crop&auto=format&q=70">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="German Elite Auto — New Port Richey, FL">
+<meta name="twitter:description" content="Dealer-level BMW, Mercedes &amp; Audi work without the dealer bill. Genuine OEM parts, honest diagnostics. West Pasco.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1644761152591-4ae6dd643850?w=1200&h=630&fit=crop&auto=format&q=70">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Cantarell:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "German Elite Auto",
+  "description": "Independent BMW, Mercedes-Benz and Audi repair specialist offering engine work, computer diagnostics, genuine OEM parts, factory-interval service and pre-purchase inspections in New Port Richey, Florida.",
+  "url": "https://wilsonramstead.github.io/german-elite-auto/",
+  "image": "https://images.unsplash.com/photo-1644761152591-4ae6dd643850?w=1200&h=630&fit=crop&auto=format&q=70",
+  "telephone": "+17275345342",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "5152 US-19",
+    "addressLocality": "New Port Richey",
+    "addressRegion": "FL",
+    "postalCode": "34652",
+    "addressCountry": "US"
+  },
+  "areaServed": "West Pasco County, FL",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.3",
+    "reviewCount": "97"
+  }
+}
+</script>
+
+<style>
+  :root{
+    --carbon:#0d1016;        /* cool near-black base */
+    --carbon-2:#12161e;
+    --graphite:#1a1f29;
+    --graphite-2:#232a36;
+    --graphite-3:#2e3745;
+    --steel:#586474;         /* mid metallic grey */
+    --steel-2:#828d9c;
+    --titanium:#c2cad5;      /* light brushed metal */
+    --titanium-2:#a8b2bf;
+    --surface:#eceff4;       /* cool light background */
+    --surface-2:#e2e7ee;
+    --card:#f9fbfd;
+    --line:#d7dde5;
+    --line-dk:rgba(255,255,255,.10);
+    --ice:#2b78d4;           /* electric ice-blue accent */
+    --ice-deep:#1a58aa;
+    --ice-bright:#5aa0ee;
+    --ice-tint:#e5eefa;
+    --gold:#e0ab3e;          /* star gold */
+    --text:#161b23;
+    --muted:#57626f;
+    --radius:12px;
+    --radius-sm:7px;
+    --shadow:0 24px 54px -28px rgba(9,13,20,.62);
+    --shadow-sm:0 12px 28px -18px rgba(9,13,20,.55);
+    --maxw:1170px;
+  }
+
+  *{box-sizing:border-box}
+  html,body{overflow-x:clip}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Cantarell",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    color:var(--text);
+    background:var(--surface);
+    line-height:1.68;
+    font-size:17px;
+    -webkit-font-smoothing:antialiased;
+  }
+  @media (max-width:560px){ body{font-size:16px} }
+
+  h1,h2,h3{font-family:"Michroma",Verdana,sans-serif;font-weight:400;line-height:1.14;margin:0;letter-spacing:-.01em}
+  p{margin:0 0 1rem}
+  a{color:var(--ice-deep)}
+  img{max-width:100%;display:block}
+
+  .wrap{max-width:var(--maxw);margin:0 auto;padding-left:24px;padding-right:24px}
+
+  .eyebrow{
+    font-family:"Michroma",sans-serif;font-weight:400;font-size:.62rem;letter-spacing:.24em;
+    text-transform:uppercase;color:var(--ice-deep);margin:0 0 1.05rem;display:flex;align-items:center;gap:.7rem;
+  }
+  .eyebrow::before{content:"";width:26px;height:2px;background:var(--ice);display:inline-block;flex:0 0 auto}
+  .eyebrow.center{justify-content:center}
+  .eyebrow.light{color:var(--ice-bright)}
+  .eyebrow.light::before{background:var(--ice-bright)}
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;gap:.55rem;justify-content:center;
+    font-family:"Cantarell",sans-serif;font-weight:700;font-size:.97rem;letter-spacing:.01em;
+    padding-top:.82rem;padding-bottom:.82rem;padding-left:1.4rem;padding-right:1.4rem;
+    border-radius:3px;border:1px solid transparent;
+    text-decoration:none;cursor:pointer;transition:transform .15s ease, box-shadow .15s ease, background .15s ease, border-color .15s ease, color .15s ease;
+    min-width:0;
+  }
+  .btn svg{width:18px;height:18px;flex:0 0 auto}
+  .btn-primary{background:var(--ice);color:#fff;box-shadow:var(--shadow-sm)}
+  .btn-primary:hover{background:var(--ice-deep);transform:translateY(-2px)}
+  .btn-dark{background:var(--carbon);color:#eef2f7;border-color:var(--carbon)}
+  .btn-dark:hover{background:#000;transform:translateY(-2px)}
+  .btn-ghost{background:transparent;color:var(--carbon);border-color:rgba(13,16,22,.26)}
+  .btn-ghost:hover{border-color:var(--carbon);background:rgba(13,16,22,.05)}
+  .btn-onhero{background:var(--surface);color:var(--carbon);border-color:var(--surface)}
+  .btn-onhero:hover{background:#fff;transform:translateY(-2px)}
+  .btn-outline-lt{background:transparent;color:#eef2f7;border-color:rgba(255,255,255,.42)}
+  .btn-outline-lt:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+  :focus-visible{outline:3px solid var(--ice-bright);outline-offset:3px;border-radius:3px}
+
+  /* ---------- Header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(236,239,244,.92);
+    backdrop-filter:saturate(140%) blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:12px;padding-bottom:12px}
+  .brand{display:flex;align-items:center;gap:12px;min-width:0;text-decoration:none;color:var(--carbon)}
+  .brand .mark{
+    flex:0 0 auto;width:46px;height:46px;border-radius:9px;
+    background:linear-gradient(150deg,#2b333f,var(--carbon));
+    display:grid;place-items:center;
+    box-shadow:var(--shadow-sm), inset 0 0 0 1px rgba(255,255,255,.12);
+    position:relative;
+  }
+  .brand .mark span{font-family:"Michroma",sans-serif;font-weight:400;font-size:.92rem;line-height:1;color:var(--titanium)}
+  .brand .mark::after{content:"";position:absolute;left:9px;right:9px;bottom:8px;height:2px;border-radius:2px;background:var(--ice)}
+  .brand .bname{min-width:0}
+  .brand .bname strong{
+    display:block;font-family:"Michroma",sans-serif;font-weight:400;
+    font-size:1.02rem;line-height:1.16;color:var(--carbon);white-space:normal;overflow-wrap:break-word;letter-spacing:-.01em;
+  }
+  .brand .bname span{
+    display:block;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--steel);font-weight:700;margin-top:4px;font-family:"Cantarell",sans-serif;
+  }
+  .header-call{flex:0 0 auto}
+  .header-call .btn{padding-top:.6rem;padding-bottom:.6rem;padding-left:1rem;padding-right:1rem;font-size:.92rem}
+  .header-call .lbl{display:inline}
+
+  @media (max-width:560px){
+    .brand .mark{width:40px;height:40px}
+    .brand .mark span{font-size:.8rem}
+    .brand .bname strong{font-size:.86rem;line-height:1.22;max-width:11em}
+    .brand .bname span{font-size:.54rem;letter-spacing:.14em}
+    .header-call .btn{padding-left:.78rem;padding-right:.78rem}
+    .header-call .lbl{display:none}
+    .brand{gap:9px}
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;color:#e9edf3;overflow:hidden;background:var(--carbon)}
+  .hero-media{position:absolute;inset:0;z-index:0}
+  .hero-media img{width:100%;height:100%;object-fit:cover}
+  .hero-media::after{
+    content:"";position:absolute;inset:0;
+    background:
+      linear-gradient(180deg, rgba(9,12,18,.74) 0%, rgba(9,12,18,.52) 44%, rgba(9,12,18,.92) 100%),
+      linear-gradient(90deg, rgba(9,12,18,.94) 0%, rgba(9,12,18,.48) 60%, rgba(9,12,18,.14) 100%);
+  }
+  .hero-inner{position:relative;z-index:1;padding-top:80px;padding-bottom:88px}
+  .hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:44px;align-items:center}
+  .hero h1{font-size:clamp(2.1rem,5vw,3.5rem);color:#fff;line-height:1.12;letter-spacing:-.015em}
+  .hero h1 em{font-style:normal;color:var(--ice-bright)}
+  .hero .lede{font-size:1.12rem;max-width:40ch;color:#ccd3dc;margin-top:1.25rem;line-height:1.7;font-family:"Cantarell",sans-serif}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.8rem}
+  .hero-badges{display:flex;flex-wrap:wrap;gap:9px;margin-top:1.75rem}
+  .chip{
+    display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;font-weight:700;
+    background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+    padding-top:.42rem;padding-bottom:.42rem;padding-left:.82rem;padding-right:.82rem;border-radius:3px;color:#e3e8ee;backdrop-filter:blur(4px);
+  }
+  .chip svg{width:14px;height:14px;color:var(--ice-bright)}
+  .chip .star{color:var(--gold)}
+
+  /* spec plate floating in hero */
+  .plate{
+    justify-self:end;
+    background:linear-gradient(158deg,#1b212c,#10141b);
+    color:#e9edf3;border-radius:10px;padding-top:26px;padding-bottom:24px;padding-left:28px;padding-right:28px;
+    box-shadow:var(--shadow), inset 0 0 0 1px rgba(255,255,255,.07);
+    max-width:340px;width:100%;position:relative;
+  }
+  .plate::before{
+    content:"";position:absolute;left:8px;right:8px;top:8px;bottom:8px;border:1px solid rgba(194,202,213,.16);border-radius:6px;pointer-events:none;
+  }
+  .plate .plate-ey{font-family:"Michroma",sans-serif;font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:var(--steel-2);position:relative}
+  .plate-top{display:flex;align-items:baseline;gap:13px;margin-top:12px;position:relative}
+  .plate-num{font-family:"Michroma",sans-serif;font-size:2.5rem;line-height:1;color:#fff}
+  .stars{display:inline-flex;gap:2px}
+  .stars svg{width:17px;height:17px;color:var(--gold)}
+  .plate .p-sub{font-size:.88rem;color:var(--steel-2);margin:.35rem 0 0;position:relative;font-family:"Cantarell",sans-serif}
+  .plate .p-sub b{color:#fff;font-weight:700}
+  .plate-src{display:flex;align-items:center;gap:.5rem;margin-top:17px;padding-top:15px;border-top:1px solid rgba(255,255,255,.12);font-size:.79rem;color:var(--steel-2);position:relative}
+  .plate-src .g{font-weight:700;font-size:1rem;letter-spacing:.4px}
+
+  @media (max-width:880px){
+    .hero-grid{grid-template-columns:1fr;gap:30px}
+    .plate{justify-self:start;max-width:360px}
+    .hero-inner{padding-top:52px;padding-bottom:60px}
+  }
+
+  /* ---------- Trust strip ---------- */
+  .trust{background:var(--graphite);color:#dde2e9}
+  .trust .row{display:flex;flex-wrap:wrap;gap:12px 34px;justify-content:center;align-items:center;padding-top:18px;padding-bottom:18px;text-align:center}
+  .trust .t{display:flex;align-items:center;gap:.6rem;font-size:.9rem;font-weight:400}
+  .trust .t svg{width:19px;height:19px;color:var(--ice-bright);flex:0 0 auto}
+  .trust .t .star{color:var(--gold)}
+  .trust .t b{color:#fff;font-weight:700}
+  .trust .sep{width:1px;height:15px;background:rgba(255,255,255,.16);display:inline-block}
+  @media (max-width:640px){ .trust .sep{display:none} }
+
+  /* ---------- Sections ---------- */
+  section{padding-top:80px;padding-bottom:80px}
+  @media (max-width:560px){ section{padding-top:54px;padding-bottom:54px} }
+  .sec-head{max-width:680px;margin-bottom:44px}
+  .sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+  .sec-head h2{font-size:clamp(1.55rem,3.6vw,2.35rem);color:var(--carbon);line-height:1.18}
+  .sec-head h2 em{font-style:normal;color:var(--ice-deep)}
+  .sec-head p{color:var(--muted);font-size:1.04rem;margin-top:1rem}
+
+  /* Services */
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .svc{
+    background:var(--card);
+    padding-top:30px;padding-bottom:30px;padding-left:28px;padding-right:28px;min-width:0;
+    transition:background .2s ease;position:relative;
+  }
+  .svc:hover{background:#fff}
+  .svc .ic{
+    width:48px;height:48px;border-radius:9px;background:linear-gradient(150deg,var(--graphite-2),var(--carbon));
+    display:grid;place-items:center;margin-bottom:17px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.1);
+  }
+  .svc .ic svg{width:23px;height:23px;color:var(--ice-bright)}
+  .svc h3{font-size:1.06rem;color:var(--carbon);margin-bottom:.65rem;letter-spacing:-.01em;line-height:1.3}
+  .svc p{color:var(--muted);font-size:.96rem;margin:0}
+  @media (max-width:860px){ .svc-grid{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:560px){ .svc-grid{grid-template-columns:1fr} }
+
+  /* Specialist band */
+  .spec{background:var(--surface-2)}
+  .spec-grid{display:grid;grid-template-columns:1fr 1.02fr;gap:52px;align-items:center}
+  .spec-figure{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);min-width:0}
+  .spec-figure img{width:100%;height:100%;max-height:490px;object-fit:cover}
+  .spec-figure .tag{
+    position:absolute;left:14px;bottom:14px;background:rgba(9,12,18,.84);color:#e9edf3;
+    font-size:.72rem;font-weight:700;letter-spacing:.03em;padding-top:.44rem;padding-bottom:.44rem;padding-left:.82rem;padding-right:.82rem;border-radius:3px;backdrop-filter:blur(4px);
+  }
+  .spec h2{font-size:clamp(1.5rem,3.4vw,2.2rem);color:var(--carbon);line-height:1.2}
+  .spec h2 em{font-style:normal;color:var(--ice-deep)}
+  .spec p{color:var(--text)}
+  .pillars{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+  .pillar{display:flex;gap:.75rem;align-items:flex-start;min-width:0}
+  .pillar svg{width:20px;height:20px;color:var(--ice);flex:0 0 auto;margin-top:4px}
+  .pillar b{display:block;color:var(--carbon);font-size:.98rem;font-weight:700}
+  .pillar span{font-size:.89rem;color:var(--muted);line-height:1.55}
+  @media (max-width:880px){
+    .spec-grid{grid-template-columns:1fr;gap:32px}
+    .spec-figure{order:-1}
+    .pillars{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:480px){ .pillars{grid-template-columns:1fr} }
+
+  /* Proof / stories band */
+  .proof{background:var(--carbon);color:#dfe4ea;position:relative;overflow:hidden}
+  .proof::before{
+    content:"";position:absolute;inset:0;opacity:.5;
+    background:
+      repeating-linear-gradient(0deg, rgba(255,255,255,.03) 0 1px, transparent 1px 52px),
+      repeating-linear-gradient(90deg, rgba(255,255,255,.03) 0 1px, transparent 1px 52px);
+  }
+  .proof .wrap{position:relative}
+  .proof .sec-head h2{color:#fff}
+  .proof .sec-head h2 em{color:var(--ice-bright)}
+  .proof .sec-head p{color:#aeb6c0}
+  .story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .story{
+    background:linear-gradient(160deg,#171c25,#11151c);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);
+    padding-top:28px;padding-bottom:28px;padding-left:26px;padding-right:26px;min-width:0;box-shadow:var(--shadow-sm);
+  }
+  .story .big{font-family:"Michroma",sans-serif;font-size:1.55rem;color:#fff;line-height:1.1;margin-bottom:.7rem}
+  .story .big em{font-style:normal;color:var(--ice-bright)}
+  .story h3{font-family:"Cantarell",sans-serif;font-weight:700;font-size:1.02rem;color:#fff;margin-bottom:.5rem;letter-spacing:0}
+  .story p{font-size:.94rem;color:#aeb6c0;margin:0;line-height:1.62}
+  @media (max-width:860px){ .story-grid{grid-template-columns:1fr;max-width:560px;margin:0 auto} }
+
+  /* Reviews */
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .rev{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding-top:30px;padding-bottom:28px;padding-left:28px;padding-right:28px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;min-width:0;
+  }
+  .rev .qm{font-family:"Michroma",sans-serif;font-size:1.8rem;line-height:.6;color:var(--ice);height:22px}
+  .rev .stars{margin:.55rem 0 1rem}
+  .rev p{font-size:1rem;color:var(--text);flex:1;line-height:1.64;margin:0}
+  .rev .who{display:flex;align-items:center;gap:12px;margin-top:20px;padding-top:17px;border-top:1px solid var(--line)}
+  .rev .av{width:42px;height:42px;border-radius:9px;background:linear-gradient(150deg,var(--graphite-2),var(--carbon));color:var(--titanium);display:grid;place-items:center;font-weight:700;font-family:"Michroma",sans-serif;font-size:.85rem;flex:0 0 auto;box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}
+  .rev .who b{display:block;color:var(--carbon);font-size:.96rem;font-weight:700}
+  .rev .who span{font-size:.79rem;color:var(--muted)}
+  @media (max-width:860px){ .rev-grid{grid-template-columns:1fr;max-width:560px;margin:0 auto} }
+
+  /* Gallery */
+  .gallery{background:var(--surface)}
+  .gal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .gal{position:relative;border-radius:var(--radius-sm);overflow:hidden;aspect-ratio:4/3;box-shadow:var(--shadow-sm);background:var(--graphite)}
+  .gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .gal:hover img{transform:scale(1.05)}
+  .gal figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding-top:14px;padding-bottom:14px;padding-left:16px;padding-right:16px;font-size:.86rem;font-weight:700;color:#fff;
+    background:linear-gradient(180deg,transparent,rgba(9,12,18,.84));
+  }
+  .placeholder-note{margin-top:24px;font-size:.83rem;color:var(--steel);text-align:center;display:flex;align-items:center;gap:.5rem;justify-content:center;flex-wrap:wrap}
+  .placeholder-note svg{width:16px;height:16px;color:var(--ice)}
+  @media (max-width:720px){ .gal-grid{grid-template-columns:1fr 1fr} }
+  @media (max-width:480px){ .gal-grid{grid-template-columns:1fr} }
+
+  /* Location / contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  .info-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding-top:14px;padding-bottom:14px;padding-left:32px;padding-right:32px;box-shadow:var(--shadow-sm)}
+  .info-row{display:flex;gap:15px;align-items:flex-start;padding-top:18px;padding-bottom:18px;border-bottom:1px solid var(--line);min-width:0}
+  .info-row:last-child{border-bottom:0}
+  .info-row .ic{width:42px;height:42px;border-radius:9px;background:linear-gradient(150deg,var(--graphite-2),var(--carbon));display:grid;place-items:center;flex:0 0 auto;box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}
+  .info-row .ic svg{width:20px;height:20px;color:var(--ice-bright)}
+  .info-row .lbl{font-family:"Michroma",sans-serif;font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:var(--steel);font-weight:400}
+  .info-row a,.info-row .val{color:var(--carbon);font-weight:700;text-decoration:none;font-size:1.05rem;overflow-wrap:break-word;display:block;margin-top:4px}
+  .info-row a:hover{color:var(--ice-deep)}
+  .info-row .sub{font-size:.87rem;color:var(--muted);font-weight:400;margin-top:3px}
+  .contact-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+  .callout{background:linear-gradient(160deg,var(--graphite-2),var(--carbon));color:#e3e8ee;border-radius:var(--radius);padding-top:28px;padding-bottom:28px;padding-left:30px;padding-right:30px;margin-top:20px;position:relative;overflow:hidden}
+  .callout::after{content:"";position:absolute;top:-40px;right:-30px;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle,rgba(43,120,212,.34),transparent 70%)}
+  .callout h3{color:#fff;font-size:1.15rem;margin-bottom:.6rem;position:relative;line-height:1.28}
+  .callout p{margin:0;color:#bcc4ce;position:relative;font-size:.96rem}
+  .map-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm)}
+  .map-visual{
+    height:258px;position:relative;
+    background:
+      radial-gradient(circle at 34% 40%, rgba(43,120,212,.16), transparent 55%),
+      repeating-linear-gradient(0deg, rgba(13,16,22,.05) 0 1px, transparent 1px 42px),
+      repeating-linear-gradient(90deg, rgba(13,16,22,.05) 0 1px, transparent 1px 42px),
+      var(--surface-2);
+    display:grid;place-items:center;text-align:center;
+  }
+  .map-visual .road{position:absolute;top:0;bottom:0;left:50%;width:26px;background:linear-gradient(180deg,#cfd5dd,#bcc3cd);transform:skewX(-8deg)}
+  .map-visual .road::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:3px;margin-left:-1.5px;background:repeating-linear-gradient(180deg,#f7f9fb 0 14px,transparent 14px 30px)}
+  .map-pin{position:relative;z-index:2;background:var(--carbon);color:#fff;padding-top:.7rem;padding-bottom:.7rem;padding-left:1.05rem;padding-right:1.05rem;border-radius:3px;font-weight:700;font-size:.88rem;display:inline-flex;align-items:center;gap:.5rem;box-shadow:var(--shadow)}
+  .map-pin svg{width:17px;height:17px;color:var(--ice-bright)}
+  .map-card .mc-foot{padding-top:18px;padding-bottom:18px;padding-left:22px;padding-right:22px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  .map-card .mc-foot .a{font-weight:700;color:var(--carbon);font-size:.94rem;min-width:0}
+  .map-card .mc-foot .a span{display:block;font-weight:400;color:var(--muted);font-size:.84rem}
+  @media (max-width:880px){ .contact-grid{grid-template-columns:1fr;gap:26px} }
+
+  /* Final CTA */
+  .final{background:var(--carbon);color:#e9edf3;text-align:center;position:relative;overflow:hidden}
+  .final::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 120%, rgba(43,120,212,.42), transparent 60%)}
+  .final .wrap{position:relative}
+  .final h2{color:#fff;font-size:clamp(1.55rem,4vw,2.5rem);line-height:1.18}
+  .final h2 em{font-style:normal;color:var(--ice-bright)}
+  .final p{color:#bcc4ce;max-width:50ch;margin:1.1rem auto 0}
+  .final .hero-cta{justify-content:center;margin-top:2rem}
+
+  /* Footer */
+  footer.site{background:#0a0d12;color:#8892a1;padding-top:46px;padding-bottom:40px}
+  .foot-grid{display:flex;flex-wrap:wrap;gap:26px;justify-content:space-between;align-items:flex-start}
+  .foot-brand{font-family:"Michroma",sans-serif;color:#fff;font-size:1.05rem;line-height:1.3}
+  .foot-brand span{display:block;font-family:"Cantarell",sans-serif;font-size:.79rem;color:#8892a1;font-weight:400;margin-top:8px;letter-spacing:.04em;text-transform:uppercase}
+  footer.site a{color:#dde2e9;text-decoration:none}
+  footer.site a:hover{color:var(--ice-bright)}
+  .foot-contact{font-size:.93rem;line-height:1.95}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.09);margin-top:32px;padding-top:22px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.8rem;color:var(--steel)}
+  .foot-bottom a{color:var(--titanium-2)}
+  .credit b{color:#dde2e9;font-weight:700}
+
+  /* fade-ins */
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease, transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    .reveal{opacity:1;transform:none;transition:none}
+    html{scroll-behavior:auto}
+    .gal:hover img{transform:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="German Elite Auto home">
+      <span class="mark" aria-hidden="true"><span>GEA</span></span>
+      <span class="bname">
+        <strong>German Elite Auto</strong>
+        <span>BMW &middot; Mercedes &middot; Audi Specialist</span>
+      </span>
+    </a>
+    <div class="header-call">
+      <a class="btn btn-primary" href="tel:+17275345342">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span class="lbl">(727)&nbsp;534-5342</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<span id="top"></span>
+
+<!-- ============ HERO ============ -->
+<section class="hero" aria-label="Introduction">
+  <div class="hero-media" aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1644761152591-4ae6dd643850?w=1700&q=72&fit=crop&auto=format" alt="">
+  </div>
+  <div class="wrap hero-inner">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow light">West Pasco &middot; New Port Richey, FL</p>
+        <h1>German-car experts. <em>Not the dealer&rsquo;s bill.</em></h1>
+        <p class="lede">An independent BMW, Mercedes-Benz and Audi specialist on US-19 &mdash; dealer-level diagnostics and genuine OEM parts, at a fraction of what the dealer charges, and always a straight answer about what actually needs doing.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="tel:+17275345342">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call the shop
+          </a>
+          <a class="btn btn-onhero" href="sms:+17275345342">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Text us
+          </a>
+        </div>
+        <div class="hero-badges">
+          <span class="chip"><svg class="star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg> 4.3 on Google &middot; 97 reviews</span>
+          <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> BMW &middot; Mercedes &middot; Audi</span>
+          <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Genuine OEM parts</span>
+        </div>
+      </div>
+      <aside class="plate" aria-label="Google review summary">
+        <div class="plate-ey">Google rating</div>
+        <div class="plate-top">
+          <div class="plate-num">4.3</div>
+          <div>
+            <div class="stars" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" opacity=".4"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            </div>
+            <p class="p-sub"><b>97</b> Google reviews</p>
+          </div>
+        </div>
+        <p class="p-sub" style="margin-top:14px">The reviews read like a pattern: honest diagnosis, real OEM parts, and bills that come in well under the dealer.</p>
+        <div class="plate-src">
+          <span class="g"><b style="color:#4285F4">G</b><b style="color:#EA4335">o</b><b style="color:#FBBC05">o</b><b style="color:#4285F4">g</b><b style="color:#34A853">l</b><b style="color:#EA4335">e</b></span>
+          <span>Verified customer reviews</span>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST STRIP ============ -->
+<div class="trust">
+  <div class="wrap row">
+    <span class="t"><svg class="star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><b>4.3</b>&nbsp;across 97 reviews</span>
+    <span class="sep"></span>
+    <span class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.1 2.1-2.1-.6-.6-2.1z"/></svg><b>German</b>&nbsp;marques only</span>
+    <span class="sep"></span>
+    <span class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg><b>Genuine</b>&nbsp;OEM parts</span>
+    <span class="sep"></span>
+    <span class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg><b>Straight</b>&nbsp;answers, fair bills</span>
+  </div>
+</div>
+
+<!-- ============ SERVICES ============ -->
+<section id="services" aria-labelledby="svc-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">What we do</p>
+      <h2 id="svc-title">Built around the German marques</h2>
+      <p>German Elite Auto focuses where the expertise matters most &mdash; BMW, Mercedes-Benz and Audi, the cars most shops would rather hand back to the dealer.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc reveal">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.1 2.1-2.1-.6-.6-2.1z"/></svg></div>
+        <h3>BMW, Mercedes &amp; Audi Repair</h3>
+        <p>From routine service to the repairs other shops shy away from &mdash; diagnosed properly and fixed right, on the marques we know inside out.</p>
+      </article>
+      <article class="svc reveal">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v-5M7 20v-3M17 20v-9"/><circle cx="12" cy="9" r="2.2"/><path d="M5 9h4.8M14.2 9H19M12 4.8V7"/></svg></div>
+        <h3>Engine Work &amp; Rebuilds</h3>
+        <p>Major work is where a specialist earns its name &mdash; from a knocking noise chased to its source to a full engine replacement done right.</p>
+      </article>
+      <article class="svc reveal">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h3l2-7 3 14 2-9 2 5h6"/></svg></div>
+        <h3>Computer Diagnostics</h3>
+        <p>A warning light on a German car isn&rsquo;t a guessing game here &mdash; we read the system and trace the real cause before anyone touches a wrench.</p>
+      </article>
+      <article class="svc reveal">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/><circle cx="12" cy="12" r="10"/></svg></div>
+        <h3>Genuine OEM Parts</h3>
+        <p>When it matters, the right part for the car &mdash; genuine BMW, Mercedes and Audi components fitted so the repair holds up the way the factory intended.</p>
+      </article>
+      <article class="svc reveal">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></div>
+        <h3>Pre-Purchase Inspections</h3>
+        <p>Thinking about a used BMW, Mercedes or Audi? Have it looked over first &mdash; a thorough check so you know exactly what you&rsquo;re buying.</p>
+      </article>
+      <article class="svc reveal">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>Service &amp; Maintenance</h3>
+        <p>Oil and fluids, brakes, belts and scheduled upkeep done to each marque&rsquo;s intervals &mdash; the maintenance that keeps small things from becoming big ones.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SPECIALIST BAND ============ -->
+<section class="spec" aria-labelledby="spec-title">
+  <div class="wrap spec-grid">
+    <div class="reveal">
+      <p class="eyebrow">The specialist difference</p>
+      <h2 id="spec-title">Dealer-level work, <em>without the dealer bill.</em></h2>
+      <p>There&rsquo;s a real difference between a shop that <em>can</em> take a German car and one that genuinely knows them. German Elite Auto works BMW, Mercedes-Benz and Audi day in and day out &mdash; the depth of a dealer service bay, without the dealer markup or the run-around. Mechanic Victor has built the shop&rsquo;s reputation one honest repair at a time.</p>
+      <p>Customers keep coming back for the same reasons the reviews repeat: honest diagnosis, genuine OEM parts, and a bill that lands well under the dealer. You&rsquo;re told what needs doing now and what can wait &mdash; not handed a padded invoice.</p>
+      <div class="pillars">
+        <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><div><b>Marque expertise</b><span>Deep, hands-on BMW, Mercedes and Audi experience.</span></div></div>
+        <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><div><b>Fair, honest pricing</b><span>Told what you need &mdash; not what pads the bill.</span></div></div>
+        <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><div><b>Genuine OEM parts</b><span>The right factory parts, fitted to last.</span></div></div>
+        <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><div><b>Tells you what can wait</b><span>Priorities first &mdash; the rest when it makes sense.</span></div></div>
+      </div>
+    </div>
+    <figure class="spec-figure reveal" style="margin:0">
+      <img src="https://images.unsplash.com/photo-1741014150693-d897e0d0d597?w=1000&q=70&fit=crop&auto=format" alt="Front end of a Mercedes-AMG performance car" loading="lazy">
+      <figcaption class="tag">The marques we know best</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ PROOF / STORIES ============ -->
+<section class="proof" aria-labelledby="proof-title">
+  <div class="wrap">
+    <div class="sec-head center">
+      <p class="eyebrow center light">Straight from the reviews</p>
+      <h2 id="proof-title">The kind of work owners <em>talk about</em></h2>
+      <p>Real stories West Pasco drivers left on Google &mdash; the reason they keep bringing their German cars back.</p>
+    </div>
+    <div class="story-grid">
+      <article class="story reveal">
+        <div class="big"><em>$1,000+</em> saved</div>
+        <h3>&ldquo;Go to the dealer,&rdquo; another shop said</h3>
+        <p>A driver was told it was a dealer-only ignition module. Here, the real cause turned out to be a starter &mdash; a fix that saved her over a thousand dollars, and made this the only place she&rsquo;ll take her C300.</p>
+      </article>
+      <article class="story reveal">
+        <div class="big">Blown <em>X6</em> engine</div>
+        <h3>A full engine replacement, done right</h3>
+        <p>When a BMW X6 needed a completely new engine, it got replaced properly &mdash; the kind of major work most shops send straight back to the dealer.</p>
+      </article>
+      <article class="story reveal">
+        <div class="big"><em>~&frac12;</em> dealer cost</div>
+        <h3>Harmonic balancer, genuine BMW parts</h3>
+        <p>A long-time customer had a harmonic balancer done at nearly half the dealer&rsquo;s price &mdash; with genuine BMW OEM parts, and a clear answer on what could wait.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section id="reviews" aria-labelledby="rev-title">
+  <div class="wrap">
+    <div class="sec-head center">
+      <p class="eyebrow center">In their words</p>
+      <h2 id="rev-title">97 reviews. <em>Here are three.</em></h2>
+      <p>A snapshot of what West Pasco drivers say after bringing their BMW, Mercedes and Audi to German Elite Auto.</p>
+    </div>
+    <div class="rev-grid">
+      <article class="rev reveal">
+        <div class="qm" aria-hidden="true">&ldquo;</div>
+        <div class="stars" aria-label="5 out of 5 stars">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+        </div>
+        <p>Another shop said it was an ignition module and to just take it to the dealer. These guys found it was the starter and saved me over $1,000. The only place I&rsquo;ll take my C300.</p>
+        <div class="who"><span class="av" aria-hidden="true">HP</span><div><b>Hollie Proctor</b><span>Google review</span></div></div>
+      </article>
+      <article class="rev reveal">
+        <div class="qm" aria-hidden="true">&ldquo;</div>
+        <div class="stars" aria-label="5 out of 5 stars">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+        </div>
+        <p>Five-plus years a customer. They did my harmonic balancer at about half the dealer cost with genuine BMW parts. They treat women fairly and always tell me what can wait.</p>
+        <div class="who"><span class="av" aria-hidden="true">KM</span><div><b>Krista Morio</b><span>Google review</span></div></div>
+      </article>
+      <article class="rev reveal">
+        <div class="qm" aria-hidden="true">&ldquo;</div>
+        <div class="stars" aria-label="5 out of 5 stars">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+        </div>
+        <p>Diagnosed my Audi Q7, fixed it, and had me back on the road in a day. Honest and fast &mdash; they WILL NOT RIP YOU OFF. Highly recommend for anyone with a German car.</p>
+        <div class="who"><span class="av" aria-hidden="true">AH</span><div><b>Aaron Haney</b><span>Google review</span></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery" aria-labelledby="gal-title">
+  <div class="wrap">
+    <div class="sec-head center">
+      <p class="eyebrow center">In the bay</p>
+      <h2 id="gal-title">The cars we <em>live in</em></h2>
+      <p>From the engine bay to the pre-purchase check &mdash; the work that keeps a German car feeling German.</p>
+    </div>
+    <div class="gal-grid">
+      <figure class="gal reveal" style="margin:0"><img src="https://images.unsplash.com/photo-1636364943627-12be2b221658?w=800&q=68&fit=crop&auto=format" alt="Close-up of a BMW M V8 engine cover in the engine bay" loading="lazy"><figcaption>Engine work &amp; diagnostics</figcaption></figure>
+      <figure class="gal reveal" style="margin:0"><img src="https://images.unsplash.com/photo-1749941042983-70caa06cc1dc?w=800&q=68&fit=crop&auto=format" alt="A black Audi SUV parked outdoors" loading="lazy"><figcaption>Audi service &amp; repair</figcaption></figure>
+      <figure class="gal reveal" style="margin:0"><img src="https://images.unsplash.com/photo-1604910119801-62754a2e6ed6?w=800&q=68&fit=crop&auto=format" alt="A black Mercedes-Benz sedan parked on a cobblestone street" loading="lazy"><figcaption>Mercedes-Benz service</figcaption></figure>
+    </div>
+    <p class="placeholder-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg> Demo photos are stock placeholders &mdash; we&rsquo;ll swap in real photos of your shop, team and cars before launch.</p>
+  </div>
+</section>
+
+<!-- ============ LOCATION / CONTACT ============ -->
+<section id="visit" aria-labelledby="visit-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Find us</p>
+      <h2 id="visit-title">On US-19 in New Port Richey</h2>
+      <p>Easy to reach from anywhere in West Pasco. Call or text and we&rsquo;ll get your BMW, Mercedes or Audi looked at.</p>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <div class="info-card">
+          <div class="info-row">
+            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div>
+              <div class="lbl">Address</div>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=5152+US-19+New+Port+Richey+FL+34652" target="_blank" rel="noopener">5152 US-19<br>New Port Richey, FL 34652</a>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+            <div>
+              <div class="lbl">Phone &amp; text</div>
+              <a href="tel:+17275345342">(727) 534-5342</a>
+              <div class="sub">Call to book, or text a quick question &mdash; we answer both.</div>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <div>
+              <div class="lbl">Scheduling</div>
+              <span class="val">Call or text ahead for availability</span>
+              <div class="sub">Tell us the car and the symptom and we&rsquo;ll get you in.</div>
+            </div>
+          </div>
+          <div class="contact-cta">
+            <a class="btn btn-primary" href="tel:+17275345342"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call now</a>
+            <a class="btn btn-ghost" href="sms:+17275345342"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Text us</a>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="map-card">
+          <div class="map-visual" aria-hidden="true">
+            <span class="road"></span>
+            <span class="map-pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> German Elite Auto</span>
+          </div>
+          <div class="mc-foot">
+            <div class="a">5152 US-19<span>New Port Richey, FL 34652</span></div>
+            <a class="btn btn-dark" href="https://www.google.com/maps/dir/?api=1&destination=5152+US-19+New+Port+Richey+FL+34652" target="_blank" rel="noopener">Get directions</a>
+          </div>
+        </div>
+        <div class="callout">
+          <h3>Buying a used German car?</h3>
+          <p>Have it inspected before you sign. A pre-purchase inspection tells you exactly what you&rsquo;re getting into &mdash; before it becomes your problem.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final" aria-labelledby="final-title">
+  <div class="wrap">
+    <p class="eyebrow center light">Ready when you are</p>
+    <h2 id="final-title">Give your German car <em>the specialist.</em></h2>
+    <p>Join the West Pasco drivers who trust German Elite Auto with everything from routine service to the engine work and diagnostics other shops won&rsquo;t touch.</p>
+    <div class="hero-cta">
+      <a class="btn btn-onhero" href="tel:+17275345342"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> (727) 534-5342</a>
+      <a class="btn btn-outline-lt" href="sms:+17275345342"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Send a text</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">German Elite Auto<span>BMW &middot; Mercedes-Benz &middot; Audi Specialist &middot; New Port Richey, FL</span></div>
+      </div>
+      <div class="foot-contact">
+        <a href="https://www.google.com/maps/dir/?api=1&destination=5152+US-19+New+Port+Richey+FL+34652" target="_blank" rel="noopener">5152 US-19, New Port Richey, FL 34652</a><br>
+        <a href="tel:+17275345342">(727) 534-5342</a> &middot; <a href="sms:+17275345342">Text us</a><br>
+        4.3 &#9733; &middot; 97 Google reviews
+      </div>
+      <div class="foot-contact">
+        <a href="#services">Services</a><br>
+        <a href="#reviews">Reviews</a><br>
+        <a href="#visit">Visit &amp; contact</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span class="credit">Website by <a href="https://wilsoninnovations.net" target="_blank" rel="noopener"><b>Wilson Innovations</b></a></span>
+      <span>&copy; <span id="yr">2026</span> German Elite Auto. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  (function(){
+    var els = document.querySelectorAll('.reveal');
+    if(!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      els.forEach(function(e){e.classList.add('in');});
+      return;
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.14, rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(e){io.observe(e);});
+  })();
+</script>
+</body>
+</html>
